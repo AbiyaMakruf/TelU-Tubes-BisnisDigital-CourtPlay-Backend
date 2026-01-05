@@ -29,7 +29,13 @@ Project ini gak berdiri sendiri loh! Ada temen-temennya yang lain:
 
 Kita pake teknologi-teknologi kece buat bikin ini semua jalan mulus. Nih intip dapur pacu kita:
 
-![Tech Stack](README/tech_stack.png)
+| Tech Stack Overview | Web App Stack |
+| :---: | :---: |
+| ![Tech Stack General](laporan_akhir/tech_stack_general.png) | ![Tech Stack Web App](laporan_akhir/tech_stack_webapp.png) |
+
+| Backend & AI Stack | Model Development Flow |
+| :---: | :---: |
+| ![Tech Stack Backend & AI](laporan_akhir/tech_stack_backend_ai.png) | ![Tech Stack Development Model](laporan_akhir/tech_stack_development_model.png) |
 
 *   **Bahasa Pemrograman:** Python 🐍 (Si raja data science!)
 *   **AI & Computer Vision:**
@@ -47,6 +53,14 @@ Kita pake teknologi-teknologi kece buat bikin ini semua jalan mulus. Nih intip d
     *   **Google Pub/Sub:** Antrian tugas biar gak macet
 *   **Monitoring:** Prometheus & Grafana (Biar kita tau kalo ada yang sakit 🤒)
 *   **Notifikasi:** Mailtrap (Kirim email laporan analisis 📧)
+
+---
+
+## 🎥 Demo & Laporan Akhir
+
+*   **Contoh video output AI analytics:** `laporan_akhir/Contoh%20video%20output%20AI%20analytics.mp4`
+*   **Video demo web app:** `laporan_akhir/Video%20demo%20web%20app.mp4`
+*   **Slide presentasi:** tersedia di folder `laporan_akhir/` (`CourtPlay - Design Thinking.pdf`, `CourtPlay - Lean Startup.pdf`)
 
 ---
 
