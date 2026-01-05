@@ -9,3 +9,4 @@ __pycache__/
 app/gcp-key.json
 models/
 inference/
+gcp-key.json

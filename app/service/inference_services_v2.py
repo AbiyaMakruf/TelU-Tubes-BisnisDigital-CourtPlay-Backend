@@ -189,7 +189,7 @@ def process_inference_task(payload: dict) -> None:
                 analytics_artifacts.get("heatmap_player_image"),
                 f"uploads/images/{uid}/{pdetail_id}/heatmap_player.png",
             ),
-            "heatmap_player_image_horizontal": None,
+            # "heatmap_player_image_horizontal": None,
             "minimap_ball_image": _upload_analytics(
                 analytics_artifacts.get("minimap_ball_image"),
                 f"uploads/images/{uid}/{pdetail_id}/minimap_ball.png",
@@ -254,10 +254,10 @@ def process_inference_task(payload: dict) -> None:
             analytics_update_payload["link_video_ball_droppings"] = analytics_uploads["minimap_ball_video"]
         if analytics_uploads["heatmap_player_image"]:
             analytics_update_payload["link_image_heatmap_player"] = analytics_uploads["heatmap_player_image"]
-        if analytics_uploads["heatmap_player_image_horizontal"]:
-            analytics_update_payload["link_image_heatmap_player_horizontal"] = analytics_uploads[
-                "heatmap_player_image_horizontal"
-            ]
+        # if analytics_uploads["heatmap_player_image_horizontal"]:
+        #     analytics_update_payload["link_image_heatmap_player_horizontal"] = analytics_uploads[
+        #         "heatmap_player_image_horizontal"
+        #     ]
         if analytics_uploads["minimap_ball_image"]:
             analytics_update_payload["link_image_ball_droppings"] = analytics_uploads["minimap_ball_image"]
         if analytics_uploads["heatmap_ball_image"]:
